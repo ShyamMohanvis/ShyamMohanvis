@@ -1,242 +1,108 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20👋%20I'm%20Shyam%20Mohan&fontSize=40&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20DSA%20Enthusiast&descAlignY=55&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shyam%20Mohan%20Vishwakarma&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20%7C%20Full-Stack%20Development%20%7C%20Python%20Backend&descSize=17&descAlignY=58&animation=fadeIn" alt="Shyam Mohan Vishwakarma — Applied AI and Full-Stack Development" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer+%F0%9F%9A%80;DSA+Problem+Solver+(Java)+%F0%9F%A7%A0;Building+Real+Projects+%F0%9F%92%BB;Open+to+Internships+%F0%9F%93%88" alt="Typing SVG" /></a>
-</p>
+<h2 align="center">Namaste 🙏 I'm Shyam</h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShyamMohanvis&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/ShyamMohanvis?label=Followers&style=for-the-badge&color=blue" alt="followers" />
-  <img src="https://img.shields.io/github/stars/ShyamMohanvis?label=Stars&style=for-the-badge&color=yellow" alt="stars" />
+  <a href="https://shyammohanvis.github.io/shyammohan-dev/?view=professional"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Shyam_01"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:Shyammohanvis@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
-
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
 ## 👨‍💻 About Me
 
-- 🎓 **Computer Science Student** passionate about software development
-- 💻 Strong in **Java, DSA, MERN Stack**
-- 🛠 Built **production-grade** projects: **NamasteStay**, **Resume Builder**, **Bus Tracking**
-- 📈 Targeting **top product companies** & **high-impact internships**
-- 🧠 Solving DSA daily on **LeetCode**
-- 🎯 Currently: Mastering **System Design** & **Advanced DSA**
-- 💬 Ask me about **MERN, Java, DSA, Full-Stack Development**
-- ⚡ Fun fact: **I debug faster than I type**
+- 🎓 **B.Tech CSE (AI & ML)** at NIET, Greater Noida — graduating **2027**, CGPA **8.25**
+- 📍 Based in **Greater Noida, Uttar Pradesh, India**
+- 🤖 I build **applied AI products**: LLM tool calling, RAG, OCR pipelines and computer-vision workflows
+- 🛠️ Full-stack builder across **React, Node.js/Express and Python/FastAPI**, with REST API and database design
+- 🧠 **250+ LeetCode problems** solved, mainly in **Java**
+- 🏆 **Second Runner-Up, Global AI Summit Hackathon** (AI for Social Good) with Civic Lens AI
+- 🌱 Currently exploring AI agents, LLM evaluation and production-grade backend systems
+- 💼 Open to **AI/ML, GenAI, Python backend, full-stack and software engineering internships**
 
-<br clear="right"/>
+> Explore my work: **[Professional Portfolio](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)** · **[Interactive AI City](https://shyammohanvis.github.io/shyammohan-dev/?view=city)**
 
 ---
 
-## 🛠 Tech Stack
+## 🧰 Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,git,github,bootstrap,vscode,postman,firebase&perline=7" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nodejs,express,fastapi,mongodb,postgres,git,github,docker,vscode,postman,firebase,tailwind,threejs&perline=9" alt="Languages and tools: Python, Java, JavaScript, TypeScript, React, Node.js, Express, FastAPI, MongoDB, PostgreSQL, Git, GitHub, Docker, VS Code, Postman, Firebase, Tailwind CSS and Three.js" />
 </p>
 
-<details open>
-<summary><b>🔥 Detailed Skills</b></summary>
-<br>
+## ⚙️ Tech Stack
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/SQL-%2307405e.svg?style=flat-square&logo=postgresql&logoColor=white) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) |
-| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=flat-square&logo=mysql&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+</p>
 
-</details>
-
----
-
-## 🏆 Hackathon Achievements
-
-<div align="center">
-
-### 🥈 Global AI Summit Hackathon | AI for Social Good
-**2nd Runner-Up (3rd position in theme)** | Jan 2026  
-📍 **GLA University, Greater Noida** | 🤝 **TATA Advanced Systems Limited**  
-
-- 🏆 Ranked **Top 3 in theme** among **1042+ teams** (Top 88 shortlisted)
-- 🚀 Built **CIVIC LENS AI**, a web & mobile civic-tech platform for AI-driven civic issue reporting
-- 💡 **Key Features:** AI image classification, smart routing & escalation, SOS complaints, real-time tracking
-- 👨‍💻 **Role:** Full-stack & system design (frontend, backend APIs, architecture)
-
-</div>
+<p align="center"><b>Focus areas:</b> Generative AI · RAG · LLM Tool Calling · OCR · Computer Vision · REST APIs · System Design</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+### 🏥 MediBridge AI
+Healthcare coordination platform with role-based portals, document OCR, hybrid RAG retrieval and source-cited report generation. Built with React, TypeScript, Node.js and FastAPI; demos use synthetic data.
+**[Case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)**
 
-### 🛡️ [CIVIC LENS AI](https://github.com/ShyamMohanvis/CIVIC-LENS-AI) ⭐ HACKATHON WINNER
+### 🏙️ Civic Lens AI
+AI-assisted civic issue reporting: photo classification, duplicate detection, department routing and status tracking. Second Runner-Up at the Global AI Summit Hackathon.
+**[Case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)**
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+### 🏨 NamasteStay
+Full-stack accommodation listing platform with authentication, image uploads, reviews and owner-only editing. Node.js, Express, MongoDB and EJS.
+**[Live demo](https://namastestay-qyfp.onrender.com)** · **[Source code](https://github.com/ShyamMohanvis/NamasteStay)**
 
-**AI-driven civic tech platform** for smart city governance and issue reporting.
-
-✨ **Key Features:**
-- 🤖 **AI Image Classification:** Automatically detects and categorizes civic issues from photos.
-- 🚑 **SOS Emergency System:** Real-time emergency reporting with instant admin alerts.
-- 📍 **Smart Routing:** Automated escalation of complaints to relevant departments.
-- 📊 **Real-time Tracking:** Live status updates for citizens and administrative dashboards.
-
-📂 **[Source Code](https://github.com/ShyamMohanvis/CIVIC-LENS-AI)**
-
----
-
-### 🏨 [NamasteStay](https://namastestay.onrender.com/listings) ⭐ LIVE PROJECT
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=white" />
-
-**Full-stack hotel listing platform** with authentication & CRUD operations
-
-✨ **Features:**
-- 🔐 User Authentication & Authorization
-- 🏨 Property Listings with Image Uploads (Cloudinary)
-- ⭐ Review & Rating System
-- 🗺️ Location-based Search
-- 📱 Responsive Design
-
-🔗 **[Live Demo](https://namastestay.onrender.com/listings)** | 📂 **[Source Code](https://github.com/ShyamMohanvis/NamasteStay)**
-
----
-
-### 📄 [Resume Builder](https://github.com/ShyamMohanvis/Resume_builder) 🤖 AI-POWERED
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-
-**AI-powered resume builder** with smart suggestions
-
-✨ **Features:**
-- 🔥 Firebase Authentication
-- 🤖 AI-Powered Content Suggestions (Gemini API)
-- 📄 Multiple Professional Templates
-- � PDF Export Functionality
-- 🎨 Modern, Responsive UI
-
-📂 **[Source Code](https://github.com/ShyamMohanvis/Resume_builder)**
-
----
-
-### 🚌 [Bus Tracking System](https://github.com/ShyamMohanvis/Bus-Tracking) 🗺️ REAL-TIME
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-
-**Real-time bus tracking** with AI predictions
-
-✨ **Features:**
-- 🗺️ Live Bus Location Tracking
-- 📍 Route Management System
-- 🤖 AI-Powered ETA Predictions
-- 📊 Analytics Dashboard
-- 🔔 Real-time Notifications
-
-📂 **[Source Code](https://github.com/ShyamMohanvis/Bus-Tracking)**
-
-</div>
-
----
-
-## 📚 Data Structures & Algorithms
-
-<img align="right" alt="DSA" width="350" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-- 💡 Solving **DSA problems daily** in **Java**
-- 🎯 **Focus Areas:**
-  - Arrays & Strings
-  - Recursion & Backtracking
-  - Trees & Graphs
-  - Dynamic Programming
-  - Sorting & Searching
-- 📈 Practicing on **LeetCode** & **GeeksforGeeks**
-- 🧠 **Goal:** 300+ problems before internship season
-- 🏆 Building **strong problem-solving foundation**
-
-<br clear="right"/>
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ShyamMohanvis&theme=tokyonight" alt="Productive Time" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShyamMohanvis&theme=tokyonight" alt="Repos Per Language" />
-</p>
+### 🌆 Interactive AI City Portfolio
+A recruiter-facing portfolio with a lazy-loaded 3D city where each district represents a project, plus a clean professional mode. React, Vite and Three.js.
+**[Professional mode](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)** · **[Explore AI City](https://shyammohanvis.github.io/shyammohan-dev/?view=city)** · **[Source code](https://github.com/ShyamMohanvis/shyammohan-dev)**
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShyamMohanvis&theme=tokyonight" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ShyamMohanvis&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=00D9FF&fire=FF6B00&currStreakLabel=00D9FF" alt="GitHub Streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShyamMohanvis&theme=tokyonight" alt="ShyamMohanvis GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShyamMohanvis&theme=tokyonight" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShyamMohanvis&theme=tokyonight" alt="Top Languages" />
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShyamMohanvis&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
-
----
-
-## 🔥 Recent Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShyamMohanvis&theme=tokyonight" alt="Profile Summary" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShyamMohanvis&theme=tokyonight" alt="Repositories per language" />
+  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShyamMohanvis&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 </p>
 
 ---
 
-## 📫 Connect With Me
+## 💬 Dev Quote
 
 <p align="center">
-  <a href="mailto:Shyammohanvis@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/shyam-mohan" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/ShyamMohanvis" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://leetcode.com/ShyamMohanvis" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+  <i>“First, solve the problem. Then, write the code.”</i><br/>
+  — John Johnson
 </p>
 
 ---
 
-<details>
-<summary><b>💡 Random Dev Quote</b></summary>
-<br>
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
-</details>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=twinkling" />
+  <b>Thanks for visiting!</b> The fastest way to see my work is the
+  <a href="https://shyammohanvis.github.io/shyammohan-dev/?view=professional">professional portfolio</a>,
+  and I'm always happy to connect on
+  <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma">LinkedIn</a>.
 </p>
 
 <p align="center">
-  <b>⭐ From <a href="https://github.com/ShyamMohanvis">ShyamMohanvis</a> with 💙</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer&animation=fadeIn" alt="" />
 </p>

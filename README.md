@@ -22,7 +22,7 @@
 - 🛠️ Hands-on experience in **Full-Stack Development** — React, Node.js/Express and Python/FastAPI
 - ☁️ Ask me about **AI Agents, REST APIs, PostgreSQL, MongoDB and System Design**
 - 🏆 **Second Runner-Up, Global AI Summit Hackathon** (AI for Social Good) with Civic Lens AI
-- 🧠 **250+ LeetCode problems** solved, mainly in **Java**
+- 🧠 **270+ LeetCode problems** solved, mainly in **Java**
 - 📍 Based in **Greater Noida, Uttar Pradesh, India**
 - 💼 Open to **AI/ML, GenAI, Python Backend, Full-Stack and SWE internships**
 - ⚡ Fun fact: I built a **3D AI City portfolio** where every building is one of my projects
@@ -39,7 +39,7 @@
 <p align="right">
   <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:Shyammohanvis@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://leetcode.com/u/Shyam_01"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/Shyam__01"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://shyammohanvis.github.io/shyammohan-dev/?view=professional"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 

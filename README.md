@@ -2,7 +2,7 @@
 
 The window shows the weather in Greater Noida right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
-[GitHub](https://github.com/ShyamMohanvis) · [Website](https://shyammohanvis.github.io/shyammohan-dev/) · [LinkedIn](https://www.linkedin.com/in/shyam-mohan-vishwakarma) &nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=ShyamMohanvis&label=Visitors&color=3fb950&style=flat" alt="Profile visitors" />
+<a href="https://github.com/ShyamMohanvis"><img src="assets/icon-github.svg" alt="GitHub" height="28"/></a> <a href="https://shyammohanvis.github.io/shyammohan-dev/"><img src="assets/icon-website.svg" alt="Website" height="28"/></a> <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma"><img src="assets/icon-linkedin.svg" alt="LinkedIn" height="28"/></a> &nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=ShyamMohanvis&label=Visitors&color=3fb950&style=flat" alt="Profile visitors" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=800&color=3FB950&vCenter=true&width=520&lines=%3E+Building+AI+Agents;%3E+RAG+%2B+LLM+Tools;%3E+Full-Stack+AI;%3E+Open+Source" alt="Building AI Agents · RAG + LLM Tools · Full-Stack AI · Open Source" />
 

@@ -8,9 +8,11 @@ The window shows the weather in Greater Noida right now. The monitor scrolls my 
 
 <img src="assets/about-stats.svg" alt="About Shyam Mohan Vishwakarma — AI Engineer building AI agents, RAG systems and full-stack AI products. 41 public repos, 15 OSS pull requests, 12 stars, 272 LeetCode." width="100%"/>
 
-<img src="assets/projects.svg" alt="Projects: NamasteStay, MediBridge AI, Civic Lens AI. Hackathons: Global AI Summit Hackathon second runner-up, HackIndia AI Hackathon team." width="100%"/>
+<img src="assets/projects-top.svg" alt="Projects: NamasteStay, MediBridge AI" width="100%"/>
 
-<p align="center"><img src="assets/hackathon-team.svg" alt="Global AI Summit Hackathon — 2nd runner-up, team AI CLANS with award cheque" width="49%"/> <img src="assets/hackathon-award.svg" alt="Shyam holding Global AI Summit Hackathon 2nd runner-up trophy and cheque" width="49%"/></p>
+<p align="center"><img src="assets/card-civic.svg" alt="Civic Lens AI" width="49%"/> <a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-team.svg"><img src="assets/card-hackathon.svg" alt="Hackathons: Global AI Summit Hackathon second runner-up, HackIndia AI Hackathon team — click to open photo" width="49%"/></a></p>
+
+<p align="center"><a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-team.svg"><img src="assets/hackathon-team.svg" alt="Global AI Summit Hackathon — 2nd runner-up, team AI CLANS with award cheque" width="49%"/></a> <a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-award.svg"><img src="assets/hackathon-award.svg" alt="Shyam holding Global AI Summit Hackathon 2nd runner-up trophy and cheque" width="49%"/></a></p>
 
 [NamasteStay live](https://namastestay-qyfp.onrender.com/listings) · [Civic Lens AI case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)
 

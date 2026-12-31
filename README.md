@@ -1,19 +1,51 @@
-<img src="assets/tiny-room-wow.svg" alt="Tiny room: window shows Greater Noida weather, monitor scrolls latest commits, shelf holds a book for each language" width="100%"/>
+<a href="https://shyammohanvis.github.io/shyammohan-dev/"><img src="assets/tiny-room-wow.svg" alt="Shyam Mohan Vishwakarma — AI Engineer, Greater Noida" width="100%"/></a>
 
-The window shows the weather in Greater Noida right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+<p align="center">
+  <a href="https://github.com/ShyamMohanvis"><img src="assets/icon-github.svg" alt="GitHub" height="28"/></a>
+  <a href="https://shyammohanvis.github.io/shyammohan-dev/"><img src="assets/icon-website.svg" alt="Portfolio" height="28"/></a>
+  <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma"><img src="assets/icon-linkedin.svg" alt="LinkedIn" height="28"/></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ShyamMohanvis"><img src="https://komarev.com/ghpvc/?username=ShyamMohanvis&label=Visitors&color=3fb950&style=flat" alt="Profile visitors"/></a>
+</p>
 
-<a href="https://github.com/ShyamMohanvis"><img src="assets/icon-github.svg" alt="GitHub" height="28"/></a> <a href="https://shyammohanvis.github.io/shyammohan-dev/"><img src="assets/icon-website.svg" alt="Website" height="28"/></a> <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma"><img src="assets/icon-linkedin.svg" alt="LinkedIn" height="28"/></a> &nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=ShyamMohanvis&label=Visitors&color=3fb950&style=flat" alt="Profile visitors" />
+<p align="center">
+  <a href="https://shyammohanvis.github.io/shyammohan-dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=800&color=3FB950&center=true&vCenter=true&width=520&lines=Building+AI+Agents;RAG+%2B+LLM+Tool+Calling;Full-Stack+AI+Products;Open+Source+Contributor" alt="Building AI Agents · RAG + LLM Tool Calling · Full-Stack AI Products · Open Source Contributor"/></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=800&color=3FB950&vCenter=true&width=520&lines=%3E+Building+AI+Agents;%3E+RAG+%2B+LLM+Tools;%3E+Full-Stack+AI;%3E+Open+Source" alt="Building AI Agents · RAG + LLM Tools · Full-Stack AI · Open Source" />
+## About
 
-<img src="assets/about-stats.svg" alt="About Shyam Mohan Vishwakarma — AI Engineer building AI agents, RAG systems and full-stack AI products. 41 public repos, 15 OSS pull requests, 12 stars, 272 LeetCode." width="100%"/>
+AI Engineer building **AI agents, RAG systems and full-stack AI products** — from LangGraph voice agents and LLM tool calling to production web apps. Based in Greater Noida, India. Open-source contributor with pull requests across Python, JavaScript and Java ecosystems.
 
-<img src="assets/projects-header.svg" alt="Projects" width="100%"/>
+**Core stack:** Python · JavaScript / TypeScript · Java · LangGraph · LangChain · FastAPI · React · Next.js · Node.js · PostgreSQL · MongoDB
 
-<p align="center"><a href="https://github.com/ShyamMohanvis/NamasteStay"><img src="assets/card-namaste.svg" alt="NamasteStay — click to open repository" width="49%"/></a> <a href="https://github.com/ShyamMohanvis/MediBridge-AI-Showcase"><img src="assets/card-medi.svg" alt="MediBridge AI — click to open showcase repository" width="49%"/></a></p>
+<a href="https://github.com/ShyamMohanvis?tab=repositories"><img src="assets/about-stats.svg" alt="43 public repositories · 15 open-source pull requests · 12 stars · 272 LeetCode problems" width="100%"/></a>
 
-<p align="center"><a href="https://github.com/ShyamMohanvis/Civic-Lens-AI-Showcase"><img src="assets/card-civic.svg" alt="Civic Lens AI — click to open repository" width="49%"/></a> <a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-team.svg"><img src="assets/card-hackathon.svg" alt="Hackathons: Global AI Summit Hackathon second runner-up, HackIndia AI Hackathon team — click to open photo" width="49%"/></a></p>
+## Featured Projects
 
-[NamasteStay live](https://namastestay-qyfp.onrender.com/listings) · [Civic Lens AI case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)
+<p align="center"><a href="https://github.com/ShyamMohanvis/NamasteStay"><img src="assets/card-namaste.svg" alt="NamasteStay — open repository" width="49%"/></a> <a href="https://github.com/ShyamMohanvis/MediBridge-AI-Showcase"><img src="assets/card-medi.svg" alt="MediBridge AI — open showcase repository" width="49%"/></a></p>
 
-<img src="assets/activity.svg" alt="Activity: animated snake eating contributions, 15 external PRs open, top repo NamasteStay" width="100%"/>
+<p align="center"><a href="https://github.com/ShyamMohanvis/Civic-Lens-AI-Showcase"><img src="assets/card-civic.svg" alt="Civic Lens AI — open showcase repository" width="49%"/></a> <a href="https://shyammohanvis.github.io/shyammohan-dev/?view=professional"><img src="assets/card-hackathon.svg" alt="Hackathons — Global AI Summit Hackathon second runner-up, HackIndia AI Hackathon team" width="49%"/></a></p>
+
+| Project | What it is | Links |
+|---|---|---|
+| **NamasteStay** | Full-stack stay platform with LLM tool calling and voice AI | [Repository](https://github.com/ShyamMohanvis/NamasteStay) · [Live demo](https://namastestay-qyfp.onrender.com/listings) |
+| **MediBridge AI** | AI-assisted healthcare information platform | [Showcase](https://github.com/ShyamMohanvis/MediBridge-AI-Showcase) |
+| **Civic Lens AI** | Computer-vision civic issue reporting | [Showcase](https://github.com/ShyamMohanvis/Civic-Lens-AI-Showcase) · [Case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional) |
+
+## Highlights
+
+- 🏆 **Global AI Summit Hackathon** — 2nd Runner-Up (Social Good), team AI CLANS
+- 🛠️ **15 external open-source pull requests** open across established projects
+- 💻 **272 LeetCode problems** solved in Java
+
+## Activity
+
+<a href="https://github.com/ShyamMohanvis"><img src="assets/activity.svg" alt="Contribution activity — 15 external pull requests open, top repository NamasteStay" width="100%"/></a>
+
+---
+
+<p align="center">
+  <a href="https://shyammohanvis.github.io/shyammohan-dev/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/shyam-mohan-vishwakarma"><b>LinkedIn</b></a> ·
+  <a href="https://leetcode.com/u/Shyam__01"><b>LeetCode</b></a>
+</p>

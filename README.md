@@ -12,8 +12,6 @@ The window shows the weather in Greater Noida right now. The monitor scrolls my 
 
 <p align="center"><img src="assets/card-civic.svg" alt="Civic Lens AI" width="49%"/> <a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-team.svg"><img src="assets/card-hackathon.svg" alt="Hackathons: Global AI Summit Hackathon second runner-up, HackIndia AI Hackathon team — click to open photo" width="49%"/></a></p>
 
-<p align="center"><a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-team.svg"><img src="assets/hackathon-team.svg" alt="Global AI Summit Hackathon — 2nd runner-up, team AI CLANS with award cheque" width="49%"/></a> <a href="https://github.com/ShyamMohanvis/ShyamMohanvis/blob/main/assets/hackathon-award.svg"><img src="assets/hackathon-award.svg" alt="Shyam holding Global AI Summit Hackathon 2nd runner-up trophy and cheque" width="49%"/></a></p>
-
 [NamasteStay live](https://namastestay-qyfp.onrender.com/listings) · [Civic Lens AI case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional)
 
 <img src="assets/activity.svg" alt="Activity: animated snake eating contributions, 15 external PRs open, top repo NamasteStay" width="100%"/>

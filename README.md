@@ -32,6 +32,10 @@ AI Engineer building **AI agents, RAG systems and full-stack AI products** — f
 | **MediBridge AI** | AI-assisted healthcare information platform | [Showcase](https://github.com/ShyamMohanvis/MediBridge-AI-Showcase) |
 | **Civic Lens AI** | Computer-vision civic issue reporting | [Showcase](https://github.com/ShyamMohanvis/Civic-Lens-AI-Showcase) · [Case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional) |
 
+## Certifications
+
+<p align="center"><a href="https://oaiacademy.credential.net/6b2e039c-b192-41a6-838a-66b11e95d47f"><img src="assets/shelf-openai.svg" alt="OpenAI Academy — Evaluate AI Applications, verified credential" width="49%"/></a> <a href="https://academy.claude.com/courses/introduction-to-model-context-protocol"><img src="assets/shelf-claude.svg" alt="Claude Academy — Building with the Claude API, Introduction to MCP, Build an MCP Server — 3 badges" width="49%"/></a></p>
+
 ## Highlights
 
 - 🏆 **Global AI Summit Hackathon** — 2nd Runner-Up (Social Good), team AI CLANS

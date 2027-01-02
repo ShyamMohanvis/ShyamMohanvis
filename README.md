@@ -18,7 +18,7 @@ AI Engineer building **AI agents, RAG systems and full-stack AI products** — f
 
 **Core stack:** Python · JavaScript / TypeScript · Java · LangGraph · LangChain · FastAPI · React · Next.js · Node.js · PostgreSQL · MongoDB
 
-<a href="https://github.com/ShyamMohanvis?tab=repositories"><img src="assets/about-stats.svg" alt="43 public repositories · 15 open-source pull requests · 12 stars · 272 LeetCode problems" width="100%"/></a>
+<a href="https://github.com/ShyamMohanvis?tab=repositories"><img src="assets/about-stats.svg" alt="47 public repositories · 18 open-source pull requests, 2 merged and 16 in review · 12 stars · 272 LeetCode problems" width="100%"/></a>
 
 ## Featured Projects
 
@@ -32,19 +32,21 @@ AI Engineer building **AI agents, RAG systems and full-stack AI products** — f
 | **MediBridge AI** | AI-assisted healthcare information platform | [Showcase](https://github.com/ShyamMohanvis/MediBridge-AI-Showcase) |
 | **Civic Lens AI** | Computer-vision civic issue reporting | [Showcase](https://github.com/ShyamMohanvis/Civic-Lens-AI-Showcase) · [Case study](https://shyammohanvis.github.io/shyammohan-dev/?view=professional) |
 
-## Certifications
+## Certifications + Open Source
 
-<p align="center"><a href="https://oaiacademy.credential.net/6b2e039c-b192-41a6-838a-66b11e95d47f"><img src="assets/shelf-openai.svg" alt="OpenAI Academy — Evaluate AI Applications, verified credential" width="49%"/></a> <a href="https://academy.claude.com/courses/introduction-to-model-context-protocol"><img src="assets/shelf-claude.svg" alt="Claude Academy — Building with the Claude API, Introduction to MCP, Build an MCP Server — 3 badges" width="49%"/></a></p>
+<p align="center"><a href="https://oaiacademy.credential.net/6b2e039c-b192-41a6-838a-66b11e95d47f"><img src="assets/shelf-openai.svg" alt="OpenAI Academy — Evaluate AI Applications, verified credential" width="24%"/></a> <a href="https://academy.claude.com/courses/introduction-to-model-context-protocol"><img src="assets/shelf-claude.svg" alt="Claude Academy — Building with the Claude API, Introduction to MCP, Build an MCP Server — 3 badges" width="24%"/></a> <a href="https://github.com/NAMAN-VERMA-02/wirecheck/pull/684"><img src="assets/shelf-wirecheck.svg" alt="Winter of Code Social — wirecheck pull request 684, Level 2, merged" width="24%"/></a> <a href="https://github.com/HarshDubey23/SELLABLE/pull/709"><img src="assets/shelf-sellable.svg" alt="Winter of Code Social — SELLABLE pull request 709, Level 1, merged" width="24%"/></a></p>
+
+<p align="center">2 pull requests merged · 16 more in review across open-source projects</p>
 
 ## Highlights
 
 - 🏆 **Global AI Summit Hackathon** — 2nd Runner-Up (Social Good), team AI CLANS
-- 🛠️ **15 external open-source pull requests** open across established projects
+- 🛠️ **2 external pull requests merged** (Winter of Code Social) · **16 more in review** across established projects
 - 💻 **272 LeetCode problems** solved in Java
 
 ## Activity
 
-<a href="https://github.com/ShyamMohanvis"><img src="assets/activity.svg" alt="Contribution activity — 15 external pull requests open, top repository NamasteStay" width="100%"/></a>
+<a href="https://github.com/ShyamMohanvis"><img src="assets/activity.svg" alt="Contribution activity — 2 external pull requests merged, 16 in review, top repository NamasteStay" width="100%"/></a>
 
 ---
 
